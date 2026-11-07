@@ -205,7 +205,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     message += `\n¡Gracias!`;
 
-    const whatsappUrl = `https://wa.me/527202393637?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/15556454114?text=${encodeURIComponent(message)}`; //luego regresarlo a mi numero personal
 
     // Show success feedback
     showReservationSuccess(name, formattedDate, time, guests);
